@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <title>Atividade Extensionista</title>
+</head>
+
+<body>
+
+<nav>
+    <ul>
+        <a href="#geracao"><i data-feather="briefcase"></i>Geração</a>
+        <a href="#transmissao"><i data-feather="image"></i>Transmissão</a>
+        <a href="#distribuicao"><i data-feather="list"></i>Distribuição</a>
+        <a href="#calculadora"><i data-feather="send"></i>Calculadora</a>
+        <a href="#impactos"><i data-feather="send"></i>Impactos</a>
+    </ul>
+</nav>
+
+<header>
+    <div class="container">
+        <h2>Energia Elétrica: Geração, Transmissão e Distribuição</h2>
+        <p>
+            O setor elétrico é estruturado em uma cadeia produtiva integrada, essencial para o desenvolvimento econômico e social. Este site oferece uma visão técnica e detalhada sobre os quatro pilares fundamentais dessa estrutura: a Geração, onde a energia é produzida; a Transmissão, que transporta a eletricidade em alta voltagem por longas distâncias; a Distribuição, responsável pela entrega local; e o Cliente Final, que fecha o ciclo de consumo e demanda. Navegue pelos módulos para compreender o funcionamento e os desafios de cada etapa.
+        </p>
+    </div>
+</header>
+
+<section id="menum" class="menum">
+    <div class="img-container">
+        <img src="assets/imagem 1.jpg" alt="Imagem ilustrativa">
+    </div>
+</section>
+
+<section id="geracao" class="section-default">
+    <div class="container">
+        <h1 class="title-green">Geração</h1>
+
+        <p>A Geração é a primeira etapa da cadeia de valor do setor elétrico. É o processo de conversão de diferentes formas de energia (mecânica, química, solar ou térmica) em energia elétrica. No Brasil, essa etapa é marcada por uma matriz predominantemente renovável, aproveitando nossos vastos recursos naturais.</p><br>
+
+        <h4><strong>Como funciona o processo?</strong></h4>
+
+        <p>A maioria das usinas funciona sob o princípio da indução eletromagnética.</p>
+        <p>A Fonte de Energia: Uma força externa (água, vento ou vapor) é utilizada para girar as pás de uma turbina.</p> 
+        <p>A Rotação: A turbina está conectada a um eixo que, ao girar, movimenta um rotor dentro de um gerador.</p>
+        <p>O Campo Magnético: Dentro do gerador, ímãs potentes giram em torno de bobinas de fios de cobre, criando um campo magnético em movimento.</p
+        <p>A Eletricidade: Esse movimento induz o fluxo de elétrons nos fios, gerando a corrente elétrica que será enviada para as redes.</p>
+
+        <h4><strong>Fontes de Geração</strong></h4>
+
+        <p><strong>Hidrelétrica:</strong> Utiliza a força da queda d'água para girar as turbinas. É a principal fonte brasileira devido ao nosso potencial hídrico.
+        </p>
+        <p><strong>Eólica:</strong> Aproveita a força dos ventos para girar aerogeradores. É uma das fontes que mais cresce no país.<p> 
+        <p><strong>Solar Fotovoltaica:</strong> Diferente das outras, não usa turbinas. Converte a luz do sol diretamente em eletricidade através do efeito fotoelétrico em painéis de silício.</p> 
+        <p><strong>Termelétrica:</strong> Utiliza o calor da queima de combustíveis (biomassa, gás natural ou carvão) para ferver água e criar vapor sob alta pressão para girar as turbinas.</p>
+    </div>
+
+    <div class="img-container">
+        <img src="assets/geracao imagem.webp" alt="Geração de energia">
+    </div>
+</section>
+
+<section id="transmissao" class="section-default">
+    <div class="container">
+        <h1 class="title-green">Transmissão</h1>
+        <p>
+            A Transmissão de Energia Elétrica é o "sistema circulatório" do setor elétrico. Ela é a etapa responsável por transportar grandes blocos de energia das usinas (onde ela é gerada) até os centros consumidores (cidades e indústrias), muitas vezes atravessando milhares de quilômetros.Para que esse transporte seja eficiente e seguro, o processo segue uma lógica técnica rigorosa dividida nos seguintes pontos:
+        </p>
+        <h4><strong>A Elevação da Tensão</strong></h4>
+        <p>A energia sai das usinas em uma voltagem relativamente baixa (geralmente entre 13,8 kV e 25 kV). Se tentássemos transportar a energia nessa voltagem por longas distâncias, a maior parte dela seria perdida na forma de calor devido à resistência dos cabos (efeito Joule).</p>
+        <h4>Sistema de Linhas de Transmissão</h4>
+        <p>Uma vez elevada, a energia viaja pelos cabos condutores (geralmente feitos de alumínio com alma de aço para maior resistência mecânica). Esses cabos são sustentados pelas torres de transmissão, que são projetadas para isolamento e dissipação de calor.</p>
+        <p>No Brasil, essas linhas formam o Sistema Interligado Nacional (SIN), uma rede imensa que permite que a energia gerada no Sul seja usada no Nordeste, e vice-versa, garantindo a segurança do suprimento.</p>
+        <h4>Papel das Subestações de Rebaixamento</h4>
+        <p>Quando a linha de transmissão chega perto das cidades ou grandes centros industriais, a voltagem precisa ser reduzida, pois a Alta Tensão é extremamente perigosa para o uso direto.Nesse ponto, a energia entra em uma subestação abaixadora. Nela, os transformadores fazem o inverso da primeira etapa: reduzem a voltagem para níveis de Subtransmissão (geralmente entre $69\text{ kV}$ e $138\text{ kV}$) antes de entregá-la para a rede de distribuição (os postes de rua).</p>
+        <h4>Estabilidade e Monitoramento</h4>
+        <p>A transmissão não é apenas sobre cabos e torres. Existe uma infraestrutura complexa de proteção:</p>
+        <p><strong>Disjuntores de Alta Tensão:</strong> Agem como "fusíveis" gigantes que cortam a energia em milissegundos se houver um curto-circuito (como um raio atingindo a linha).</p>
+        <p><strong>Isoladores:</strong> Aqueles discos de cerâmica ou vidro no topo das torres que impedem que a eletricidade passe para a estrutura metálica da torre.</p>
+        <p><strong>Centro de Operação:</strong> Toda a rede é monitorada em tempo real (no Brasil pelo ONS - Operador Nacional do Sistema) para equilibrar a carga e evitar apagões.</p>
+    </div>
+</section>
+<section id="distribuicao" class="section-default">
+    <div class="container">
+        <h1 class="title-green">Distribuição</h1>
+        <p>
+           A Distribuição de Energia Elétrica é a etapa final do sistema elétrico, funcionando como a ponte entre a rede de alta tensão e os consumidores finais (residências, comércios e indústrias). Enquanto a transmissão transporta energia por longas distâncias, a distribuição a entrega localmente, adaptando a voltagem para níveis seguros de uso. 
+        </p>
+        <h4>A Chegada na Subestação de Distribuição</h4>
+        <p>O processo começa quando as linhas de transmissão chegam às cidades e entregam a eletricidade para as subestações de distribuição. Nesse local, transformadores reduzem a voltagem de níveis muito altos (como $138\text{ kV}$) para níveis de Média Tensão (geralmente entre $13,8\text{ kV}$ e $34,5\text{ kV}$), que é a voltagem que circula nos fios superiores dos postes de rua.</p>
+        <h4>A Rede Primária (Média Tensão)</h4>
+        <p>Essa rede é composta pelos fios que vemos no topo dos postes. Ela transporta a energia pelas avenidas e bairros até chegar aos transformadores de distribuição (aqueles "tambores" fixados nos postes). Grandes indústrias e hospitais costumam comprar energia diretamente desta rede, possuindo suas próprias subestações internas para gerenciar o consumo.</p>
+        <h4>Transformadores de Poste e a Rede Secundária</h4>
+        <p>Para que a energia entre nas casas, ela precisa passar por uma última redução. Os transformadores nos postes baixam a voltagem para a Baixa Tensão, que no Brasil é padronizada em 127V ou 220V. A partir daí, a energia segue pela rede secundária (os fios mais baixos no poste) até o ramal de ligação que conecta a rede ao medidor (relógio) do cliente.</p>
+        <h4>Componentes e Equipamentos de Proteção</h4>
+        <p>A rede de distribuição é equipada com diversos dispositivos para garantir a continuidade do serviço e a segurança:</p><br>
+        <p><strong>Religadores:</strong> Equipamentos que "tentam" ligar a energia automaticamente após uma falha temporária (como um galho encostando no fio).</p>
+        <p><strong>Chaves Fusíveis:</strong> Conhecidas popularmente como "canelas", elas protegem o sistema contra sobrecargas, desligando o trecho afetado.</p>
+        <p><strong>Para-raios:</strong> Protegem os equipamentos da rede contra surtos causados por descargas atmosféricas.</p>
+        
+    </div>
+</section>
+
+<section id="calculadora" class="section-default calc-container">
+
+
+    <div class="calc-text">
+        <h1 class="title-green">Calculadora</h1>
+        <p>
+            Você pode calcular abaixo seu consumo em reais,
+            informando a quantidade do seu consumo em kWh
+            e o valor da tarifa de energia elétrica da sua cidade.
+        </p>
+    </div>
+
+
+    <div class="calc-box">
+
+        <div class="input-group">
+            <label for="consumo">Consumo em kWh</label>
+            <input type="number" id="consumo" placeholder="Ex: 150">
+        </div>
+
+        <div class="input-group">
+            <label for="tarifa">Tarifa local (R$)</label>
+            <input type="number" id="tarifa" placeholder="Ex: 0.92">
+        </div>
+
+        <button onclick="calc()">Calcular </button>
+
+        <div id="resultado"></div>
+    </div>
+
+</section>
+
+
+
+<section id="impactos" class="section-default">
+    <div class="container">
+        <h1 class="title-green">Impactos Socioeconômicos</h1>
+        <p>
+           O setor elétrico funciona como um ecossistema interconectado. Quando ocorre o desvio de energia — a manipulação de medidores ou conexões clandestinas diretamente na rede — o equilíbrio desse sistema é rompido, gerando uma reação em cadeia que prejudica toda a sociedade. 
+        </p>
+        <h4>O Impacto Econômico: Quem paga a conta?</h4>
+        <p>Existe um mito de que o prejuízo do desvio de energia é absorvido apenas pelas concessionárias. Na realidade, o modelo regulatório brasileiro prevê que parte das perdas não técnicas seja repassada para a tarifa de energia.</p><br>
+        <p><strong>Aumento na Conta de Luz:</strong> Os consumidores que pagam suas contas em dia acabam subsidiando a energia que foi furtada, pois os custos de operação da rede precisam ser cobertos.</p>
+        <p><strong>Redução de Investimentos:</strong> O capital que as empresas deixam de arrecadar devido aos desvios reduz a capacidade de investimento em modernização da rede, tecnologias de automação e melhoria da qualidade do fornecimento.</p>
+        <p><strong>Perda de Arrecadação de Impostos:</strong> O desvio de energia também significa que impostos como o ICMS, PIS e COFINS não são recolhidos sobre aquele consumo, resultando em menos recursos para saúde, educação e infraestrutura pública.</p><br>
+        <h4>Impactos Sociais e Riscos à Segurança</h4>
+        <p>O desvio de energia é uma prática perigosa que coloca em risco não apenas quem a pratica, mas toda a vizinhança.</p>
+        <p><strong>Sobrecarga e Apagões: </strong>As redes são projetadas para suportar uma determinada carga. Conexões clandestinas não são contabilizadas, o que causa sobrecarga nos transformadores, resultando em quedas de energia constantes e queima de aparelhos eletrodomésticos dos vizinhos.</p>
+        <p><strong>Risco de Incêndios e Choques:</strong> Instalações irregulares não seguem normas técnicas. Fios expostos e conexões precárias são as principais causas de curtos-circuitos que geram incêndios em comunidades e acidentes fatais por eletrocussão.</p>
+        <p><strong>Prejuízo ao Desenvolvimento Local:</strong> Instabilidades no fornecimento de energia afastam pequenos empreendedores e comércios de áreas com altos índices de desvio, prejudicando a geração de empregos na região.</p><br>
+        <h4>Benefícios do Uso Consciente e Seguro</h4>
+        <p>A alternativa ao desvio não é apenas a regularização, mas a adoção de uma cultura de uso eficiente. O uso consciente traz benefícios tangíveis para o indivíduo e para o coletivo.</p><br>
+        <p><strong>Saúde Financeira Familiar:</strong> Através de hábitos simples — como a escolha de eletrodomésticos com selo Procel A, uso de iluminação LED e atenção ao chuveiro elétrico — é possível reduzir o valor da fatura de forma legal e sustentável.</p>
+        <p><strong>Estabilidade do Sistema:</strong> Quando todos consomem de forma oficial e consciente, a rede opera dentro de seus limites nominais, reduzindo drasticamente o número de interrupções por falhas técnicas.</p>
+        <p><strong>Preservação Ambiental:</strong> Toda energia economizada significa que menos recursos naturais precisam ser explorados. Em períodos de seca, o consumo consciente ajuda a evitar o acionamento de usinas termelétricas, que são mais caras e poluentes.</p>
+        <h4>Segurança Jurídica e Regularização</h4>
+        <p>É importante ressaltar que o desvio de energia é tipificado como crime no Código Penal Brasileiro (Art. 155 - Furto ou Art. 171 - Estelionato). A regularização, além de ser um dever cidadão, garante:</p><br>
+        <p><strong>Assistência Técnica:</strong> Apenas clientes regulares têm direito a suporte 24h em caso de falta de energia ou problemas na rede externa.</p>
+        <p><strong>Tarifa Social:</strong> Famílias de baixa renda que se mantêm regulares podem ter acesso a descontos de até 65% na conta de luz através do Cadastro Único, garantindo o acesso à energia de forma digna e barata sem precisar recorrer a práticas ilegais.</p>
+        
+
+        
+    </div>
+</section>
+
+<script>
+    feather.replace()
+</script>
+<script src="script.js"></script>
+
+</body>
+</html>
